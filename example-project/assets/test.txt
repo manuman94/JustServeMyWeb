@@ -1,9 +1,0 @@
-This is a test file in a subdirectory!
-
-If you can see this, it means:
-✅ Subdirectory assets are working
-✅ File serving is working correctly
-✅ Your ZIP extraction preserved directory structure
-
-Great job! Your JustServeMyWeb installation is working perfectly.
-

@@ -4,6 +4,19 @@
   "description": "Simple file hosting service with project management",
   "type": "module",
   "main": "dist/server/index.js",
+  "license": "MIT",
+  "keywords": [
+    "file-hosting",
+    "static-site",
+    "self-hosted",
+    "express",
+    "preact",
+    "docker"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/justservemyweb.git"
+  },
   "scripts": {
     "dev": "concurrently \"npm run dev:server\" \"npm run dev:client\"",
     "dev:server": "tsx watch src/server/index.ts",

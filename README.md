@@ -156,6 +156,25 @@ location /s/ {
 }
 ```
 
+## Contributing
+
+Contributions are welcome! Feel free to:
+
+- Report bugs
+- Suggest features
+- Submit pull requests
+- Improve documentation
+
 ## License
 
-MIT
+MIT License - see [LICENSE](LICENSE) file for details.
+
+You are free to:
+
+- ✅ Use commercially
+- ✅ Modify
+- ✅ Distribute
+- ✅ Sell
+- ✅ Use privately
+
+No warranty is provided.
