@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    ports:
+      - "3000:80"
+    volumes:
+      - ./data:/app/data
+      - ./html:/app/html
+    environment:
+      - NODE_ENV=production
+      - JWT_SECRET=change-me-in-production
+    restart: unless-stopped

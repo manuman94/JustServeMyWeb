@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Example Project - JustServeMyWeb</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎉 It Works!</h1>
+        <p>Your project is successfully hosted on JustServeMyWeb</p>
+      </header>
+
+      <main>
+        <section class="card">
+          <h2>What's This?</h2>
+          <p>
+            This is an example project to demonstrate that your file hosting
+            service is working correctly. You uploaded a ZIP file, and now it's
+            being served as a static website!
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>How It Works</h2>
+          <ol>
+            <li>
+              You uploaded a ZIP file containing HTML, CSS, and JavaScript
+            </li>
+            <li>The server extracted it to a directory</li>
+            <li>Now it's being served at <code>/s/your-slug/</code></li>
+          </ol>
+        </section>
+
+        <section class="card">
+          <h2>Try This</h2>
+          <button onclick="showMessage()">Click Me!</button>
+          <p id="message"></p>
+        </section>
+
+        <section class="card">
+          <h2>Features Demonstrated</h2>
+          <ul>
+            <li>✅ HTML rendering</li>
+            <li>✅ External CSS file (<code>style.css</code>)</li>
+            <li>✅ External JavaScript file (<code>script.js</code>)</li>
+            <li>✅ Subdirectory assets (<code>assets/test.txt</code>)</li>
+            <li>✅ Emoji and Unicode support 🚀</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2>Test Asset Loading</h2>
+          <p>
+            <a href="assets/test.txt" target="_blank"
+              >Click here to test asset loading</a
+            >
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <p>Powered by <strong>JustServeMyWeb</strong></p>
+        <p>
+          <small> Page loaded at: <span id="loadTime"></span> </small>
+        </p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

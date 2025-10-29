@@ -1,0 +1,44 @@
+# Build stage
+FROM node:20-alpine AS builder
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+
+# Install dependencies
+RUN npm ci
+
+# Copy source code
+COPY . .
+
+# Build frontend and backend
+RUN npm run build
+
+# Production stage
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Copy package files
+COPY package*.json ./
+
+# Install production dependencies only
+RUN npm ci --omit=dev
+
+# Copy built files from builder
+COPY --from=builder /app/dist ./dist
+
+# Create directories for data and static files
+RUN mkdir -p /app/data /app/html/s
+
+# Set environment variables
+ENV NODE_ENV=production
+ENV PORT=80
+
+# Expose port
+EXPOSE 80
+
+# Start the application
+CMD ["node", "dist/server/index.js"]
+

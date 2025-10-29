@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JustServeMyWeb</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css"
+    />
+    <style>
+      body {
+        padding: 2rem 0;
+      }
+      .container {
+        max-width: 1000px;
+      }
+      .project-link {
+        word-break: break-all;
+      }
+      .actions {
+        display: flex;
+        gap: 0.5rem;
+        justify-content: flex-end;
+      }
+      .error {
+        color: var(--del-color);
+        margin-top: 0.5rem;
+      }
+      .success {
+        color: var(--ins-color);
+        margin-top: 0.5rem;
+      }
+      table {
+        margin-top: 1rem;
+      }
+      .empty-state {
+        text-align: center;
+        padding: 3rem 0;
+        color: var(--muted-color);
+      }
+      .file-input-wrapper {
+        position: relative;
+        overflow: hidden;
+        display: inline-block;
+        width: 100%;
+      }
+      .file-input-wrapper input[type="file"] {
+        position: absolute;
+        left: -9999px;
+      }
+      .file-input-label {
+        display: block;
+        padding: 0.75rem 1rem;
+        background: var(--primary);
+        color: var(--primary-inverse);
+        border-radius: 0.25rem;
+        cursor: pointer;
+        text-align: center;
+      }
+      .file-input-label:hover {
+        background: var(--primary-hover);
+      }
+      .file-name {
+        margin-top: 0.5rem;
+        font-size: 0.875rem;
+        color: var(--muted-color);
+      }
+      .size-badge {
+        font-size: 0.875rem;
+        color: var(--muted-color);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
