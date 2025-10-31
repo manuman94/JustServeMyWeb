@@ -5,4 +5,6 @@ export const rateLimiter = rateLimit({
   max: 100, // Limit each IP to 100 requests per windowMs
   standardHeaders: true,
   legacyHeaders: false,
+  // Trust X-Forwarded-For header when behind proxy
+  validate: { xForwardedForHeader: false },
 });

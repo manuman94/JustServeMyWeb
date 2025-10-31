@@ -11,6 +11,9 @@ import { rateLimiter } from "./middleware/rateLimiter.js";
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+// Trust proxy - required when behind reverse proxy (nginx, CapRover, etc.)
+app.set('trust proxy', 1);
+
 // Initialize database
 initDatabase();
 
